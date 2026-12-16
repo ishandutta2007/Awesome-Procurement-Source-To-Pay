@@ -76,7 +76,7 @@ The **Source-to-Pay (S2P) & Procurement Software market** is estimated at **$8.5
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[odoo/odoo](https://github.com/odoo/odoo)** | [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social)](https://github.com/odoo/odoo/stargazers) | LGPL-3.0 | Open-source ERP with purchase orders, approvals, receiving, and supplier invoices. Two-step approval with optional third above amount threshold. Odoo Community free to self-host; hosted plans from ~$20/user/mo. **Best for**: orgs wanting modular procurement alongside CRM, inventory, accounting. |
 | **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social)](https://github.com/frappe/erpnext/stargazers) | GPL-3.0 | Open-source ERP with material requests, RFQs with supplier portal, and scorecards. Multi-level workflows and budget controls. Frappe Cloud hosting from $5/mo. **Best for**: SMBs wanting procurement inside complete open-source ERP with managed hosting path. |
@@ -87,11 +87,11 @@ The **Source-to-Pay (S2P) & Procurement Software market** is estimated at **$8.5
 | **[DylanMerigaud/ledgerloop](https://github.com/DylanMerigaud/ledgerloop)** | [![GitHub Repo stars](https://img.shields.io/github/stars/DylanMerigaud/ledgerloop?style=social)](https://github.com/DylanMerigaud/ledgerloop/stargazers) | AGPL-3.0 | Standalone procure-to-pay workflow (AGPL-3.0) by former procurement fintech engineer. **Critical design principle**: invoice matching and approval gates are **deterministic code**, never a model's guess. Line-by-line matching with 1% price tolerance. AI confined to PDF parsing + investigator agent. **Best for**: teams wanting self-hosted P2P where payment decisions are exact and repeatable. |
 | **[zavora-ai/mcp-procurement](https://github.com/zavora-ai/mcp-procurement)** | [![GitHub Repo stars](https://img.shields.io/github/stars/zavora-ai/mcp-procurement?style=social)](https://github.com/zavora-ai/mcp-procurement/stargazers) | Apache-2.0 | Procurement MCP server with **37 tools covering full source-to-pay lifecycle**: supplier management, POs, RFQs, contracts, goods receipt, three-way matching, budgets, diversity tracking, 10 intelligence tools. Governance gates: `po_approve` requiring authorization, `budget_check` before approval. **Best for**: AI-agent-driven procurement workflows with enforced quality and budget discipline. |
 
-> **Sorting**: Table sorted by **GitHub Stars (descending)**. Star badges link to each repo's stargazers page. Star counts update dynamically via shields.io.
+> **Sorting**: Table sorted by **GitHub_Stars (descending)**. Stars_Badges link to each repo's stargazers page. Stars_Counts update dynamically via shields.io.
 
 ### Additional Strong Open-Source Options 🔧
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Enterprise-DNA-OS/Spend-Analysis](https://github.com/Enterprise-DNA-OS/Spend-Analysis)** | [![GitHub Repo stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/Spend-Analysis?style=social)](https://github.com/Enterprise-DNA-OS/Spend-Analysis/stargazers) | MIT | Spend analysis system — "just a database and Claude Code." Answers supplier concentration, price variance, missing PO refs, duplicate invoice lines, data freshness. 36 CLI commands. **Best for**: teams wanting spend analytics with AI-agent access to a database they own. |
 | **[aribaiq](https://github.com/your-org/aribaiq)** | [![GitHub Repo stars](https://img.shields.io/github/stars/your-org/aribaiq?style=social)](https://github.com/your-org/aribaiq/stargazers) | MIT | Python library for AI-powered procurement analytics: supplier intelligence scoring (on-time rate, defect rate, ESG, spend concentration), spend analytics, ESG scoring, responsible AI checks, GenAI-ready prompts. CLI included. **Best for**: analytics teams wanting procurement intelligence without a full platform. |
@@ -107,7 +107,7 @@ The **Source-to-Pay (S2P) & Procurement Software market** is estimated at **$8.5
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, pricing/free tier (for SaaS), stars badge (for OSS), and whether it's SaaS or open-source.
+3. Include: name, link, 1–2 sentence description, pricing/free tier (for SaaS), Stars_Badge (for OSS), and whether it's SaaS or open-source.
 4. Submit PR with a short explanation.
 
 Star the repo ⭐ if you find it useful!
